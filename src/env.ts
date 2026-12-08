@@ -15,7 +15,7 @@ export type AppEnv = {
 
 export function loadEnv(source: NodeJS.ProcessEnv = process.env): AppEnv {
   const required = [
-    'SCALEKIT_ENV_URL',
+    'SCALEKIT_ENVIRONMENT_URL',
     'SCALEKIT_CLIENT_ID',
     'SCALEKIT_CLIENT_SECRET',
     'SCALEKIT_MCP_CONFIG_ID',
@@ -42,7 +42,7 @@ export function loadEnv(source: NodeJS.ProcessEnv = process.env): AppEnv {
 
   return {
     port: Number(source.PORT ?? 3456),
-    scalekitEnvUrl: source.SCALEKIT_ENV_URL!.replace(/\/$/, ''),
+    scalekitEnvUrl: source.SCALEKIT_ENVIRONMENT_URL!.replace(/\/$/, ''),
     scalekitClientId: source.SCALEKIT_CLIENT_ID!,
     scalekitClientSecret: source.SCALEKIT_CLIENT_SECRET!,
     scalekitMcpConfigId: source.SCALEKIT_MCP_CONFIG_ID!,

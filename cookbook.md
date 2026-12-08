@@ -87,7 +87,7 @@ cp .env.example .env
 Fill `.env`. Never commit that file.
 
 ```bash
-SCALEKIT_ENV_URL=https://YOUR-ENV.scalekit.dev
+SCALEKIT_ENVIRONMENT_URL=https://YOUR-ENV.scalekit.dev
 SCALEKIT_CLIENT_ID=
 SCALEKIT_CLIENT_SECRET=
 SCALEKIT_MCP_CONFIG_ID=cfg_...
