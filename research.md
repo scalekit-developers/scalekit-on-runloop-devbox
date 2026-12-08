@@ -1,4 +1,4 @@
-# Scalekit AgentKit × Runloop — research
+# Scalekit × Runloop — research
 
 Date: 2026-08-27  
 Sources: official docs via Exa + Linear SK-1454.
@@ -7,7 +7,7 @@ Sources: official docs via Exa + Linear SK-1454.
 
 | Layer | Owner | What it is |
 |-------|--------|------------|
-| Who the user is, and which SaaS tokens they grant | Scalekit AgentKit | Connections, connected accounts, hosted OAuth, Virtual MCP session tokens |
+| Who the user is, and which SaaS tokens they grant | Scalekit | Connections, connected accounts, hosted OAuth, Virtual MCP session tokens |
 | Where the agent runs | Runloop | Devbox (isolated VM), MCP Hub, Agent Gateways, network policies |
 
 These products do not overlap.
@@ -25,7 +25,7 @@ It is **not** the user-tool endpoint. Use Virtual MCP `mcp_server_url` + a sessi
 
 Gap: Hub secrets are account-static (PAT / bearer / header / basic). No per-user OAuth, consent, or refresh.
 
-## Scalekit AgentKit (docs.scalekit.com/agentkit)
+## Scalekit (docs.scalekit.com/agentkit)
 
 - **Connection**: one dashboard config for all users (OAuth app, scopes).
 - **Connected account**: per-user tokens and status (`ACTIVE`, `EXPIRED`, `PENDING_AUTH`, …).
